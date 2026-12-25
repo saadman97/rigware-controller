@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="App" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/stage</item>
+        <item name="android:colorAccent">@color/lime</item>
+        <item name="android:fontFamily">@font/barlow_semibold</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" xmlns:tools="http://schemas.android.com/tools" tools:targetApi="p">shortEdges</item>
+        <item name="android:alertDialogTheme">@style/Dialog</item>
+    </style>
+    <style name="Dialog" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">@color/lime</item>
+        <item name="android:windowBackground">@color/panel</item>
+        <item name="android:fontFamily">@font/barlow_semibold</item>
+    </style>
+    <color name="stage">#120A14</color>
+    <color name="panel">#24162A</color>
+    <color name="lime">#B7F03C</color>
+</resources>
